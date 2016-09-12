@@ -1,5 +1,3 @@
-## Installation and Configuration on Mac and Linux ##
-
 In the future, much of the instructions below will be automated so that setup is quick and painless. 
 
 This has been tested on Mac OSX 10.11 and Ubuntu 14.04.
