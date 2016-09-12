@@ -11,7 +11,7 @@ It is recommended to run Tenma in a Python Virtual Environment.
 2. Run the following commands in Command Prompt:
     1. Install Virtual Environment: `pip install virtualenv`
     2. Change to the directory you want install Tenma. For example, if you want to install this in your Documents folder: `cd Users\[YOUR WINDOWS USERNAME]\Documents`
-    3. Create your virtual environment: `virtualenv --p python3 venv`
+    3. Create your virtual environment: `virtualenv venv`
     4. Activate virtual environment: `Scripts\activate`
 
 #### Install Tenma ####
