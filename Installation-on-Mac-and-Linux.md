@@ -26,3 +26,5 @@ It is recommended to run Tenma in a Python Virtual Environment.
 	* For example: `python manage.py runserver 192.168.1.30:8000`
 4. In your browser, go to `http://[YOUR IP ADDRESS]:8000`
 	* For example: `http://192.168.1.30:8000` 
+
+Next, you'll want to [import your comics](https://github.com/hmhrex/Tenma/wiki/Importing-your-comics).
