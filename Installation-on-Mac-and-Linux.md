@@ -22,9 +22,18 @@ It is recommended to run Tenma in a Python Virtual Environment.
     2. Install dependencies: `pip install -r requirements.txt`
     3. Create your database: `python manage.py migrate`
     4. Create your admin user: `python manage.py createsuperuser`
-    5. Start your local server: `python manage.py runserver [YOUR IP ADDRESS]:8000`
-	* For example: `python manage.py runserver 192.168.1.30:8000`
-4. In your browser, go to `http://[YOUR IP ADDRESS]:8000`
-	* For example: `http://192.168.1.30:8000` 
+4. Open a second terminal window and run the following commands:
+    1. Change into the `venv` directory: `cd ~/Documents/venv`
+    2. Activate virtual environment: `source venv/bin/activate`
+    3. Change into the `tenmaserver` directory: `cd ~/Documents/venv/tenmaserver`
+    4. Start up Celery for task management: `celery -A tenma worker --loglevel=info`
+    5. Keep Celery running!
+    
+### Get Running! ###
+
+1. Start your local server: `python manage.py runserver [YOUR IP ADDRESS]:8000`
+    * For example: `python manage.py runserver 192.168.1.30:8000`
+1. In your browser, go to `http://[YOUR IP ADDRESS]:8000`
+    * For example: `http://192.168.1.30:8000` 
 
 Next, you'll want to [import your comics](https://github.com/hmhrex/Tenma/wiki/Importing-your-comics).
