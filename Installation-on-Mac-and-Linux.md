@@ -29,7 +29,7 @@ It is recommended to run Tenma in a Python Virtual Environment.
     4. Start up Celery for task management: `celery -A tenma worker --loglevel=info`
     5. Keep Celery running!
     
-### Get Running! ###
+#### Get Running! ####
 
 1. Start your local server: `python manage.py runserver [YOUR IP ADDRESS]:8000`
     * For example: `python manage.py runserver 192.168.1.30:8000`
