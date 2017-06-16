@@ -18,7 +18,7 @@ It is recommended to run Tenma in a Python Virtual Environment.
 1. Download the repository, unarchive it, and rename it to `tenmaserver`.
 2. Copy `tenmaserver` to the `venv` directory.
 3. Run the following commands in Terminal:
-    1. Change into the tenmaserver directory: `cd ~/Documents/venv`
+    1. Change into the tenmaserver directory: `cd ~/Documents/venv/tenmaserver`
     2. Install dependencies: `pip install -r requirements.txt`
     3. Create your database: `python manage.py migrate`
     4. Create your admin user: `python manage.py createsuperuser`
