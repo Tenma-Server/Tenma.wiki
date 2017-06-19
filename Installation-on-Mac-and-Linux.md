@@ -6,7 +6,7 @@ This has been tested on Mac OSX 10.11 and Ubuntu 14.04.
 
 It is recommended to run Tenma in a Python Virtual Environment. 
 
-1. Install Python 3.4 or greater: https://www.python.org/
+1. Install Python 3.5 or greater: https://www.python.org/
 2. Run the following commands in Terminal:
     1. Install Virtual Environment: `pip install virtualenv`
     2. Change to the directory you want install Tenma. For example, if you want to install this in your Documents folder: `cd ~/Documents/`
