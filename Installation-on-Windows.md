@@ -6,7 +6,7 @@ This has been tested on Windows 7.
 
 It is recommended to run Tenma in a Python Virtual Environment. 
 
-1. Install Python 3.4 or greater: https://www.python.org/
+1. Install Python 3.5 or greater: https://www.python.org/
     - **NOTE:** When installing, make sure to check the "Add Python.exe to Path" checkbox.
 2. Run the following commands in Command Prompt:
     1. Install Virtual Environment: `pip install virtualenv`
