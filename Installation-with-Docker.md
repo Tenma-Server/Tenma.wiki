@@ -1,4 +1,4 @@
-_Command are all run in your command prompt or terminal_
+_Commands are to be run in your command prompt or terminal_
 
 1. Install [Docker](https://docker.com)
 2. Pull the image: `docker pull hmhrex/tenma`
