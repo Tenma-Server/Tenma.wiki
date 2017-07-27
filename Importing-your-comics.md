@@ -1,4 +1,4 @@
-1. Add your comics to the `tenmaserver/files` directory.
+1. Add your comics to the `tenmaserver/files` directory (if you're using Docker, add your comics to the library directory you configured).
 	1. Remember to follow the best practices when [organizing your comics directories](https://github.com/hmhrex/Tenma/wiki/Organizing-your-comics-directories).
 2. If you're using the ComicVine API:
 	1. In Tenma, click the Settings button in the top-right corner.
