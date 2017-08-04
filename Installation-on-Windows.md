@@ -34,6 +34,7 @@ It is recommended to run Tenma in a Python Virtual Environment.
 3. Run the following commands in Command Prompt:
     1. Change into the `tenmaserver` directory: `cd Users\[YOUR WINDOWS USERNAME]\Documents\venv\tenmaserver`
     2. Install dependencies: `pip install -r requirements.txt`
+    3. Generate a secret key (for Django security): `python manage.py generatesecretkey`
     3. Create your database: `python manage.py migrate`
     4. Create your admin user: `python manage.py createsuperuser`
 
