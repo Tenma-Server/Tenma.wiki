@@ -1,6 +1,6 @@
 In the future, much of the instructions below will be automated so that setup is quick and painless. 
 
-This has been tested on Windows 7.
+This has been tested on Windows 7 and Windows 10.
 
 #### Create the Virtual Environment ####
 
