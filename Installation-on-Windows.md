@@ -8,7 +8,8 @@ It is recommended to run Tenma in a Python Virtual Environment.
 
 1. Install Python 3.5 or greater: https://www.python.org/
     - **NOTE:** When installing, make sure to check the "Add Python.exe to Path" checkbox.
-2. Run the following commands in Command Prompt:
+2. Install Visual C++ 2015 Build Tools: http://landinghub.visualstudio.com/visual-cpp-build-tools
+3. Run the following commands in Command Prompt:
     1. Install Virtual Environment: `pip install virtualenv`
     2. Change to the directory you want install Tenma. For example, if you want to install this in your Documents folder: `cd Users\[YOUR WINDOWS USERNAME]\Documents`
     3. Create your virtual environment: `virtualenv venv`
